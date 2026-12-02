@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "app": "mastertech-post-principal",
+  "serial": 1,
+  "date": "2026-12-02T22:55:53.583Z",
+  "version": "0.42.0",
+  "file": "paquets/0.42.0.bin",
+  "size": 23443031,
+  "sha256": "a5126d7ec779c622d34a6bd09451587ab2b2babdd8329ce34f90ee0ab11a3b42",
+  "contenu_sha256": "d091aae4461b45c71684d5b8749f16e3f495f368c32f3bb520d326783ec17a33",
+  "notes": "Mastertech peut maintenant se mettre à jour à distance."
+}
